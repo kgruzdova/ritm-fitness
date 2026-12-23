@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121613">
+  <meta name="description" content="RITM. Учебная концепция камерной фитнес-студии: персональные и групповые тренировки с вниманием к вашему уровню.">
+  <title>RITM / Фитнес в своём ритме</title>
+  <link rel="icon" href="assets/favicon.ico?v=ritm-mark-1" sizes="16x16 32x32" type="image/x-icon">
+  <link rel="icon" href="assets/favicon.svg?v=ritm-mark-1" sizes="any" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-group" viewBox="0 0 32 32"><circle cx="11" cy="10" r="4"/><circle cx="23" cy="9" r="4"/><path d="M2 26v-3a9 9 0 0 1 18 0v3M20 17a8 8 0 0 1 10 8"/></symbol>
+    <symbol id="icon-rocket" viewBox="0 0 32 32"><path d="m12 21-4-1-3-5 7-3C16 5 22 3 28 3c0 6-2 12-9 16l-3 7-5-3 1-2Z"/><circle cx="21" cy="10" r="3"/><path d="M8 24c-4 0-5 5-5 5s5-1 5-5Z"/></symbol>
+    <symbol id="icon-plan" viewBox="0 0 32 32"><path d="m3 9 13-6 13 6-13 6L3 9Zm0 7 13 6 13-6M3 23l13 6 13-6"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="23" rx="4"/><path d="M10 2v8M22 2v8M4 14h24M10 20h4M19 20h3M10 25h4"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  </svg>
+
+  <div class="page-shell" id="top">
+    <header class="header">
+      <a class="logo" href="#top" aria-label="RITM, на главную"><img src="assets/logo/ritm-logo.svg" alt="RITM" width="394" height="88"></a>
+      <div class="nav-panel" id="nav-menu">
+        <nav class="nav" aria-label="Основная навигация">
+          <a href="#training">Тренировки</a>
+          <a href="#trainers">Тренеры</a>
+          <a href="#schedule">Расписание</a>
+          <a href="#prices">Цены</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+      </div>
+      <a class="button button-lime header-cta" href="#signup">Записаться</a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-photo"><img src="assets/photos-v2/hero.jpg" alt="Тренер помогает девушке выполнять упражнение с гантелью" width="1536" height="1024" fetchpriority="high"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Фитнес-студия · Москва</p>
+          <h1 id="hero-title">Сильнее.<br> В своём <em>ритме.</em></h1>
+          <p class="hero-description">Персональные и групповые тренировки<br class="desktop-break"> с вниманием к вашему уровню.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#signup">Записаться на тренировку</a>
+            <a class="button button-outline" href="#training">Выбрать формат</a>
+          </div>
+          <p class="first-visit"><span aria-hidden="true">/</span>Первое занятие <span class="dash">–</span> 700 ₽</p>
+        </div>
+      </section>
+
+      <section class="facts" aria-label="Коротко о студии">
+        <div class="fact"><strong>до 8</strong><span>человек в группе</span></div>
+        <div class="fact"><strong>55–60</strong><span>минут на тренировку</span></div>
+        <div class="fact"><strong>07–22</strong><span>открыты в будни</span></div>
+      </section>
+
+      <section class="benefits" aria-labelledby="benefits-title">
+        <h2 id="benefits-title">Начать проще,<br> когда всё понятно</h2>
+        <ul class="benefits-list">
+          <li><svg class="icon"><use href="#icon-group"/></svg><span>Небольшие<br> группы</span></li>
+          <li><svg class="icon"><use href="#icon-rocket"/></svg><span>Поддержка<br> на старте</span></li>
+          <li><svg class="icon"><use href="#icon-plan"/></svg><span>Понятный<br> план</span></li>
+          <li><svg class="icon"><use href="#icon-calendar"/></svg><span>Удобное<br> расписание</span></li>
+        </ul>
+      </section>
+
+      <section class="training section-space" id="training" aria-labelledby="training-title">
+        <h2 id="training-title">Выберите свой ритм</h2>
+        <div class="training-grid">
+          <a class="training-card" href="#signup" data-format="personal">
+            <div class="card-photo"><img src="assets/photos-v2/personal.jpg" alt="Персональное занятие с тренером" width="1536" height="1024" loading="lazy"></div>
+            <div class="card-body"><h3>Персональные<br> тренировки</h3><p>Индивидуальный подход и фокус на ваших целях.</p><div class="card-bottom"><span><strong>3 500 ₽</strong><span class="duration"> / 60 мин</span></span><svg class="arrow"><use href="#icon-arrow"/></svg></div></div>
+          </a>
+          <a class="training-card" href="#signup" data-format="group">
+            <div class="card-photo"><img src="assets/photos-v2/group.jpg" alt="Групповая тренировка в студии" width="1536" height="1024" loading="lazy"></div>
+            <div class="card-body"><h3>Групповые<br> занятия</h3><p>Эффективные тренировки в комфортной группе.</p><div class="card-bottom"><span><strong>1 200 ₽</strong><span class="duration"> / 55 мин</span></span><svg class="arrow"><use href="#icon-arrow"/></svg></div></div>
+          </a>
+          <a class="training-card" href="#signup" data-format="beginner">
+            <div class="card-photo"><img src="assets/photos-v2/beginner.jpg" alt="Коврик, полотенце и лаймовая бутылка для воды" width="1536" height="1024" loading="lazy"></div>
+            <div class="card-body"><h3>Старт для новичков</h3><p>Продуманный вводный курс, чтобы уверенно начать.</p><div class="card-bottom"><span><strong>11 900 ₽</strong><span class="duration"> / 4 занятия</span></span><svg class="arrow"><use href="#icon-arrow"/></svg></div></div>
+          </a>
+          <a class="training-card" href="#signup" data-format="consultation">
+            <div class="card-photo"><img src="assets/photos-v2/consultation.jpg" alt="Обсуждение тренировочного плана с тренером" width="1536" height="1024" loading="lazy"></div>
+            <div class="card-body"><h3>Консультация тренера</h3><p>Разбор целей, подбор формата и рекомендации по нагрузке.</p><div class="card-bottom"><span><strong>1 000 ₽</strong><span class="duration"> / 30 мин</span></span><svg class="arrow"><use href="#icon-arrow"/></svg></div></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="training-quiz section-space" id="training-quiz" aria-labelledby="quiz-title">
+        <div class="quiz-intro">
+          <h2 id="quiz-title">Найдите свой ритм</h2>
+          <p>Ответьте на три вопроса, чтобы выбрать формат первой тренировки.</p>
+        </div>
+        <form class="quiz-form">
+          <div class="quiz-questions">
+            <label>Ваш опыт
+              <select name="experience" required>
+                <option value="" selected disabled>Выберите вариант</option>
+                <option value="beginner">Начинаю с нуля</option>
+                <option value="returning">Возвращаюсь после перерыва</option>
+                <option value="regular">Тренируюсь регулярно</option>
+              </select>
+            </label>
+            <label>Ваша цель
+              <select name="goal" required>
+                <option value="" selected disabled>Выберите вариант</option>
+                <option value="habit">Заниматься регулярно</option>
+                <option value="technique">Улучшить технику</option>
+                <option value="unsure">Понять, с чего начать</option>
+              </select>
+            </label>
+            <label>Удобное время
+              <select name="availability" required>
+                <option value="" selected disabled>Выберите вариант</option>
+                <option value="morning">Утро</option>
+                <option value="evening">Вечер</option>
+                <option value="flexible">Гибкий график</option>
+              </select>
+            </label>
+          </div>
+          <button class="button button-lime" type="submit">Подобрать формат</button>
+        </form>
+        <div class="quiz-result" hidden>
+          <div role="status"><h3></h3><p></p></div>
+          <a class="button button-outline" href="#signup">Выбрать этот формат</a>
+        </div>
+      </section>
+
+      <section class="first-session section-space" id="first-session" aria-labelledby="first-session-title">
+        <h2 id="first-session-title">Как проходит первое занятие</h2>
+        <div class="first-session-grid">
+          <article class="info-card session-card"><span class="step-number" aria-hidden="true">01</span><h3>Знакомимся</h3><p>Обсуждаем ваш опыт, цели и самочувствие. Знакомим с тренером и показываем студию.</p></article>
+          <article class="info-card session-card"><span class="step-number" aria-hidden="true">02</span><h3>Находим ваш темп</h3><p>Разбираем основные движения, подбираем нагрузку и тренируемся с вниманием к технике.</p></article>
+          <article class="info-card session-card"><span class="step-number" aria-hidden="true">03</span><h3>Планируем следующий шаг</h3><p>Отвечаем на вопросы и обсуждаем, какой формат и график занятий подойдут именно вам.</p></article>
+        </div>
+      </section>
+
+      <section class="studio section-space" id="studio" aria-labelledby="studio-title">
+        <div class="section-intro"><h2 id="studio-title">Место для вашей<br> новой привычки</h2><p>Камерная фитнес-студия в Москве с вниманием к людям, движению и комфорту. Современное оборудование, продуманные тренировки и атмосфера, в которую хочется возвращаться.</p></div>
+        <img class="studio-photo" src="assets/photos-v2/studio.jpg" alt="Светлый зал RITM с большими окнами, гантелями и оборудованием для тренировок" width="1536" height="1024" loading="lazy">
+      </section>
+
+      <section class="team section-space" id="trainers" aria-labelledby="team-title">
+        <h2 id="team-title">Знакомьтесь<br> до первого занятия</h2>
+        <div class="team-grid">
+          <article class="trainer"><div class="trainer-photo"><img src="assets/photos-v2/anna-denoised.png" alt="Анна Миронова, персонаж концепции" width="1536" height="1024" loading="lazy"></div><h3>Анна Миронова</h3><p>Тренер по функциональному<br> тренингу</p></article>
+          <article class="trainer"><div class="trainer-photo"><img src="assets/photos-v2/maxim-denoised.png" alt="Максим Орлов, персонаж концепции" width="1536" height="1024" loading="lazy"></div><h3>Максим Орлов</h3><p>Тренер по силовым тренировкам</p></article>
+          <article class="trainer"><div class="trainer-photo"><img src="assets/photos-v2/elena-denoised.png" alt="Елена Соколова, персонаж концепции" width="1536" height="1024" loading="lazy"></div><h3>Елена Соколова</h3><p>Тренер по мобильности<br> и восстановлению</p></article>
+        </div>
+      </section>
+
+      <section class="pricing-schedule section-space" aria-label="Цены и расписание">
+        <div class="pricing" id="prices">
+          <h2>Понятные<br> условия старта</h2>
+          <div class="price-grid">
+            <a class="price-card featured" href="#signup" data-format="first"><h3>Первое групповое</h3><p>Знакомство со студией<br> и форматом.</p><strong>700 ₽</strong></a>
+            <a class="price-card" href="#signup" data-format="group"><h3>8 групповых</h3><p>Выгодный пакет<br> для регулярных тренировок.</p><strong>8 000 ₽</strong></a>
+            <a class="price-card" href="#signup" data-format="personal"><h3>4 персональных</h3><p>Индивидуальная работа<br> с тренером на результат.</p><strong>12 800 ₽</strong></a>
+          </div>
+        </div>
+        <div class="schedule" id="schedule">
+          <h2>Расписание на неделю</h2>
+          <p class="schedule-note">Пример расписания</p>
+          <div class="schedule-filters">
+            <label>День<select id="schedule-day"><option value="">Все дни</option><option value="mon">Понедельник</option><option value="wed">Среда</option><option value="fri">Пятница</option></select></label>
+            <label>Направление<select id="schedule-type"><option value="">Все направления</option><option value="group">Групповая тренировка</option><option value="functional">Функциональный тренинг</option><option value="strength">Силовая тренировка</option></select></label>
+          </div>
+          <ul class="schedule-list">
+            <li data-day="mon" data-type="group"><a href="#signup"><span><span class="schedule-day">Понедельник</span><strong>Групповая тренировка</strong></span><time datetime="08:00">08:00</time></a></li>
+            <li data-day="wed" data-type="functional"><a href="#signup"><span><span class="schedule-day">Среда</span><strong>Функциональный тренинг</strong></span><time datetime="10:00">10:00</time></a></li>
+            <li data-day="fri" data-type="strength"><a href="#signup"><span><span class="schedule-day">Пятница</span><strong>Силовая тренировка</strong></span><time datetime="19:00">19:00</time></a></li>
+          </ul>
+          <p class="schedule-empty" role="status" hidden>По этим фильтрам занятий нет.</p>
+          <button class="text-button schedule-reset" type="button" hidden>Сбросить фильтры</button>
+        </div>
+      </section>
+
+      <section class="membership section-space" id="membership" aria-labelledby="membership-title">
+        <h2 id="membership-title">Что входит в абонемент</h2>
+        <div class="membership-grid">
+          <article class="info-card membership-card"><svg class="icon" aria-hidden="true"><use href="#icon-calendar"/></svg><h3>30 дней на занятия</h3><p>Пакеты групповых, персональных занятий и программа для новичков действуют с первого посещения.</p></article>
+          <article class="info-card membership-card"><svg class="icon" aria-hidden="true"><use href="#icon-plan"/></svg><h3>Запись заранее</h3><p>Обсудим подходящий формат и удобное время. Персональные занятия проходят по предварительной записи.</p></article>
+          <article class="info-card membership-card"><svg class="icon" aria-hidden="true"><use href="#icon-rocket"/></svg><h3>Перенос без спешки</h3><p>Отмените занятие минимум за 12 часов, чтобы сохранить его в пакете. При поздней отмене занятие списывается.</p></article>
+          <article class="info-card membership-card"><svg class="icon" aria-hidden="true"><use href="#icon-calendar"/></svg><h3>Пауза до 7 дней</h3><p>Абонемент можно заморозить один раз. Сообщите заранее: продлим срок пакета на время вашей паузы.</p></article>
+        </div>
+      </section>
+
+      <section class="reviews-faq section-space" aria-label="Отзывы и ответы на вопросы">
+        <div class="reviews"><h2>Отзывы для макета</h2><div class="reviews-grid">
+          <figure class="review"><img src="assets/photos-v2/review-maria.jpg" width="384" height="256" loading="lazy" alt=""><figcaption><p class="review-name">Мария К.</p><blockquote>«Отличная атмосфера, внимательные тренеры и понятный прогресс. С удовольствием хожу уже второй месяц.»</blockquote></figcaption></figure>
+          <figure class="review"><img src="assets/photos-v2/review-alexey.jpg" width="384" height="256" loading="lazy" alt=""><figcaption><p class="review-name">Алексей В.</p><blockquote>«Наконец нашёл студию, где комфортно и действительно помогают. Тренировки разнообразные, чувствую результат.»</blockquote></figcaption></figure>
+        </div></div>
+        <div class="faq"><h2>Частые вопросы</h2>
+          <details><summary>Подойдёт ли мне, если я новичок?<svg class="chevron"><use href="#icon-chevron"/></svg></summary><div class="faq-answer"><p>Да. Начните с консультации или программы «Старт для новичков»: познакомим с оборудованием и объясним базовые упражнения. Нагрузку подберём с учётом вашей подготовки.</p></div></details>
+          <details><summary>Что нужно взять с собой на тренировку?<svg class="chevron"><use href="#icon-chevron"/></svg></summary><div class="faq-answer"><p>Спортивную одежду, чистую сменную обувь и бутылку воды. Приходите за 10 минут до начала, чтобы спокойно переодеться и познакомиться с тренером.</p></div></details>
+          <details><summary>Можно ли совмещать групповые и персональные?<svg class="chevron"><use href="#icon-chevron"/></svg></summary><div class="faq-answer"><p>Да, эти форматы можно сочетать. На консультации обсудим ваши цели, опыт и доступное время, чтобы выбрать подходящий график.</p></div></details>
+        </div>
+      </section>
+
+      <section class="signup section-space" id="signup" aria-labelledby="signup-title">
+        <div class="signup-visual" aria-hidden="true"><img src="assets/signup-still-life.jpg" alt="" width="2172" height="724" loading="lazy"></div>
+        <div class="signup-intro"><h2 id="signup-title">Найдём ваш ритм</h2><p>Оставьте заявку: поможем выбрать подходящий формат и время для первой тренировки.</p></div>
+        <form class="signup-form" action="/api/leads" method="post" novalidate>
+          <div class="signup-selection" hidden>
+            <p role="status"></p>
+            <button class="text-button" type="button">Снять выбор</button>
+          </div>
+          <div class="form-fields">
+            <div class="field"><label class="visually-hidden" for="name">Имя</label><input id="name" name="name" autocomplete="given-name" placeholder="Имя" maxlength="70" required aria-describedby="name-error"><span class="field-error" id="name-error"></span></div>
+            <div class="field"><label class="visually-hidden" for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="Телефон" maxlength="30" required aria-describedby="phone-error"><span class="field-error" id="phone-error"></span></div>
+            <div class="field"><label class="visually-hidden" for="format">Формат занятий</label><div class="select-wrap"><select id="format" name="format" required aria-describedby="format-error"><option value="" disabled selected>Формат занятий</option><option value="personal">Персональные тренировки</option><option value="group">Групповые занятия</option><option value="beginner">Старт для новичков</option><option value="consultation">Консультация тренера</option><option value="first">Первое групповое</option><option value="help">Помогите определиться</option></select><svg class="chevron"><use href="#icon-chevron"/></svg></div><span class="field-error" id="format-error"></span></div>
+            <div class="field email-field" hidden><label class="visually-hidden" for="email">Электронная почта</label><input id="email" name="email" type="email" autocomplete="email" placeholder="Электронная почта" maxlength="254" disabled aria-describedby="email-error"><span class="field-error" id="email-error"></span></div>
+            <fieldset class="contact-method" id="contact-method" aria-describedby="contact-method-error"><legend>Предпочтительный способ связи</legend><div class="contact-options">
+              <label class="contact-option"><input class="visually-hidden" type="radio" name="contact-method" value="telegram" required><span class="contact-choice-tile"><img src="assets/messengers/telegram.svg" alt="" width="22" height="22"><span>Telegram</span></span></label>
+              <label class="contact-option"><input class="visually-hidden" type="radio" name="contact-method" value="max"><span class="contact-choice-tile"><img src="assets/messengers/max.svg" alt="" width="22" height="22"><span>MAX</span></span></label>
+              <label class="contact-option"><input class="visually-hidden" type="radio" name="contact-method" value="whatsapp"><span class="contact-choice-tile"><img src="assets/messengers/whatsapp.svg" alt="" width="22" height="22"><span>WhatsApp</span></span></label>
+              <label class="contact-option"><input class="visually-hidden" type="radio" name="contact-method" value="email"><span class="contact-choice-tile"><img src="assets/messengers/mail.svg" alt="" width="22" height="22"><span>Почта</span></span></label>
+              <label class="contact-option"><input class="visually-hidden" type="radio" name="contact-method" value="phone"><span class="contact-choice-tile"><img src="assets/messengers/phone.svg" alt="" width="22" height="22"><span>Звонок</span></span></label>
+            </div><p class="field-error" id="contact-method-error" role="status"></p></fieldset>
+            <button class="button button-lime submit-button" type="submit">Обсудить первую тренировку</button>
+          </div>
+          <div class="consent">
+            <input id="consent" name="consent" type="checkbox" required aria-describedby="consent-error">
+            <div><label for="consent">Даю согласие на обработку персональных данных для рассмотрения заявки.</label>
+              <button class="text-button consent-policy" type="button" data-open-policy>Политика конфиденциальности и текст согласия</button>
+            </div>
+          </div>
+          <p class="field-error consent-error" id="consent-error"></p>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="contacts section-space" id="contacts" aria-labelledby="contacts-title">
+        <div class="contact-info">
+          <h2 id="contacts-title">Контакты<br> и как добраться</h2>
+          <p class="contact-intro">Ваш следующий шаг к движению начинается со знакомства.</p>
+          <dl class="contact-details">
+            <div><dt><svg class="contact-detail-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>Адрес</dt><dd>Москва, ул. Ритма, 8</dd></div>
+            <div><dt><svg class="contact-detail-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Телефон</dt><dd>+7 (000) 000-00-00</dd></div>
+            <div><dt><svg class="contact-detail-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>Почта</dt><dd>hello@ritm.example</dd></div>
+            <div><dt><svg class="contact-detail-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v3M16 2v3M3 9h18M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01M16 17h.01"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>Режим работы</dt><dd>Пн–пт: 07:00–22:00<br>Сб–вс: 09:00–20:00</dd></div>
+          </dl>
+          <div class="contact-messengers"><p>Мессенджеры</p><ul aria-label="Способы связи в мессенджерах"><li><span class="contact-messenger"><img src="assets/messengers/max.svg" alt="" width="26" height="26"><span>MAX</span></span></li><li><span class="contact-messenger"><img src="assets/messengers/telegram.svg" alt="" width="26" height="26"><span>Telegram</span></span></li></ul></div>
+          <a class="button button-lime" href="#signup">Обсудить первую тренировку</a>
+        </div>
+        <figure class="contact-photo"><img src="assets/photos-v2/studio.jpg" alt="Интерьер студии RITM с новым логотипом на графитовой стене" width="1536" height="1024" loading="lazy"><figcaption><svg class="icon" aria-hidden="true"><use href="#icon-calendar"/></svg><div><strong>Время для вашего ритма</strong><p>Выберите формат и оставьте контакт в форме. Обсудим удобное время для знакомства со студией.</p></div></figcaption></figure>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="logo" href="#top" aria-label="RITM, наверх"><img src="assets/logo/ritm-logo.svg" alt="RITM" width="394" height="88" loading="lazy"></a><span>Москва</span><span>Пн–пт, 07:00–22:00</span><span>ООО "РИТМ", ОГРН1142354562399</span><button class="text-button" type="button" data-open-policy>Политика конфиденциальности</button></footer>
+  </div>
+
+  <dialog class="policy-dialog" aria-labelledby="policy-title">
+    <div class="dialog-header">
+      <h2 id="policy-title" tabindex="-1" autofocus>Политика конфиденциальности</h2>
+      <button class="dialog-close" type="button" aria-label="Закрыть окно">×</button>
+    </div>
+    <article aria-labelledby="policy-title">
+      <p class="policy-draft">Шаблон. Поля в квадратных скобках заполняются перед публикацией.</p>
+      <p>Редакция от [дата]. Политика описывает обработку персональных данных посетителей сайта [домен сайта] по Федеральному закону от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+      <h3>Оператор и контакты</h3>
+      <p>[Полное наименование организации или ФИО оператора], [ИНН], [ОГРН или ОГРНИП при наличии], [почтовый адрес]. Для обращений по персональным данным: [электронная почта оператора].</p>
+      <h3>Цель и состав данных</h3>
+      <p>Мы обрабатываем данные для рассмотрения заявки, связи выбранным способом и согласования тренировки. Форма передаёт имя, телефон, email при выборе почты, предпочтительный способ связи, формат занятий, выбранное занятие из расписания, если оно указано, и отметку о согласии. Сервер фиксирует идентификатор, источник и время получения заявки. Основание обработки данных формы — согласие заявителя.</p>
+      <h3>Хранение, доступ и передача</h3>
+      <p>Оператор собирает, записывает, хранит и использует данные для указанной цели. Заявки доступны уполномоченному администратору после входа. Место хранения: [сведения о размещении базы данных]. Срок хранения: [срок или критерии его определения]. Получатели и основания передачи: [хостинг, сервисы связи и другие получатели при наличии]. Трансграничная передача: [сведения при наличии].</p>
+      <p>Доступ к заявкам ограничен. По достижении цели, истечении срока хранения или отзыве согласия данные удаляются [порядок и сроки удаления], если у оператора нет иного законного основания продолжать обработку.</p>
+      <h3>Права и порядок обращений</h3>
+      <p>Вы можете запросить сведения об обработке, уточнение, блокирование или удаление данных в предусмотренных законом случаях, а также отозвать согласие. Направьте обращение на [электронная почта оператора] или по адресу [почтовый адрес]. Действия оператора можно обжаловать в Роскомнадзор или в суд.</p>
+    </article>
+    <section class="policy-consent" aria-labelledby="policy-consent-title">
+      <h3 id="policy-consent-title">Согласие на обработку персональных данных</h3>
+      <p>Я даю согласие оператору [наименование оператора, адрес] на обработку данных из формы записи сайта [домен сайта] для рассмотрения моей заявки и связи со мной. Согласие распространяется на имя, телефон, email при выборе почты, способ связи, формат и выбранное занятие при наличии, а также отметку о согласии, идентификатор, источник и время заявки.</p>
+      <p>Оператор может собирать, записывать, хранить, уточнять, использовать и удалять эти данные для указанной цели. Срок действия согласия: [срок или условие окончания]. Отозвать его можно обращением на [электронная почта или почтовый адрес оператора].</p>
+      <div class="policy-actions">
+        <button class="button button-outline" type="button" data-policy-choice="decline">Не согласен</button>
+        <button class="button button-lime" type="button" data-policy-choice="accept">Согласиться</button>
+      </div>
+    </section>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,38 @@
+# Локальные переменные окружения и секреты
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Временные файлы и логи
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Служебные файлы Windows и macOS
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# Служебные результаты браузерной автоматизации
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# История редактора
+.history/
+
+# Локальные зависимости и база заявок
+node_modules/
+/server/data/
+
+# Сборка GitHub Pages
+/_site/

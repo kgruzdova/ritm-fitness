@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявки · RITM</title>
+  <link rel="stylesheet" href="/admin.css">
+  <script src="/admin/app.js" defer></script>
+</head>
+<body>
+  <main class="workspace">
+    <header>
+      <div><img class="brand" src="/assets/logo/ritm-logo.svg" alt="RITM" width="394" height="88"><h1>Заявки</h1></div>
+      <form method="post" action="/admin/logout"><button class="outline" type="submit">Выйти</button></form>
+    </header>
+    <section class="panel stats-panel" id="format-stats" aria-labelledby="stats-title">
+      <div class="stats-heading">
+        <h2 id="stats-title">Заявки по форматам занятий</h2>
+        <p class="stats-total">Всего заявок <strong id="total-leads">…</strong></p>
+      </div>
+      <div class="stats-filter" role="group" aria-label="Период статистики">
+        <button type="button" data-period="week" aria-pressed="false">Неделя</button>
+        <button type="button" data-period="month" aria-pressed="false">Месяц</button>
+        <button type="button" data-period="year" aria-pressed="false">Год</button>
+        <button type="button" data-period="all" aria-pressed="true">Всё время</button>
+      </div>
+      <div class="stats-range" id="stats-range" hidden>
+        <button class="outline" type="button" id="stats-older" aria-label="Предыдущий период">←</button>
+        <span id="stats-dates"></span>
+        <button class="outline" type="button" id="stats-newer" aria-label="Следующий период" disabled>→</button>
+      </div>
+      <p id="stats-status" role="status">Загружаем статистику…</p>
+      <button class="outline" id="stats-retry" type="button" hidden>Повторить загрузку статистики</button>
+      <dl id="stats" class="stats-chart"></dl>
+    </section>
+    <section class="panel" aria-label="Список заявок">
+      <div class="lead-controls">
+        <div class="lead-views" role="group" aria-label="Раздел заявок">
+          <button type="button" class="outline" data-lead-view="active" aria-pressed="true">Заявки</button>
+          <button type="button" class="outline" data-lead-view="deleted" aria-pressed="false">Удалённые</button>
+        </div>
+        <label id="status-filter-label">Статус <select id="status-filter"><option value="">Все статусы</option></select></label>
+      </div>
+      <p id="list-action-status" role="status"></p>
+      <p id="list-status" role="status">Загружаем заявки…</p>
+      <button id="retry" class="outline" type="button" hidden>Повторить загрузку</button>
+      <div class="table-scroll" id="lead-table" role="region" aria-label="Таблица заявок" tabindex="0" hidden>
+        <table>
+          <thead><tr>
+            <th scope="col">Дата</th>
+            <th scope="col">Тип</th>
+            <th scope="col">Имя</th>
+            <th scope="col">Телефон</th>
+            <th scope="col">Способ связи</th>
+            <th scope="col">Формат занятий</th>
+            <th scope="col">Статус</th>
+          </tr></thead>
+          <tbody id="leads"></tbody>
+        </table>
+      </div>
+      <nav aria-label="Страницы заявок" id="pagination" hidden>
+        <button class="outline" id="previous" type="button">Назад</button>
+        <span id="page-number"></span>
+        <button class="outline" id="next" type="button">Далее</button>
+      </nav>
+    </section>
+  </main>
+  <dialog aria-labelledby="detail-title">
+    <div class="detail-heading">
+      <h2 id="detail-title">Детали заявки</h2>
+      <form method="dialog"><button class="outline" type="submit">Закрыть</button></form>
+    </div>
+    <p id="detail-status" role="status"></p>
+    <button id="detail-retry" class="outline" type="button" hidden>Повторить загрузку</button>
+    <dl id="details"></dl>
+    <div class="detail-actions" id="detail-actions" hidden>
+      <label class="detail-status-control" id="detail-status-control">Статус заявки <select id="detail-lead-status"></select></label>
+      <button class="outline" id="edit-lead" type="button">Редактировать</button>
+      <button class="outline danger" id="trash-lead" type="button">Удалить</button>
+      <button class="outline" id="restore-lead" type="button" hidden>Восстановить</button>
+    </div>
+    <form id="lead-edit-form" hidden>
+      <label>Имя<input name="name" required minlength="2" maxlength="70"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="30"></label>
+      <label>Способ связи<select name="contactMethod" required><option value="">Выберите способ связи</option></select></label>
+      <label id="edit-email-field" hidden>Электронная почта<input name="email" type="email" maxlength="254" disabled></label>
+      <label>Формат занятий<select name="format" required><option value="">Выберите формат</option></select></label>
+      <div class="detail-actions">
+        <button type="submit">Сохранить</button>
+        <button class="outline" id="cancel-edit" type="button">Отмена</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
