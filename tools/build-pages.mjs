@@ -13,8 +13,8 @@ const html = sourceHtml
     'class="button button-lime submit-button" type="submit" disabled aria-describedby="pages-form-note"'
   )
   .replace(
-    '<p class="form-status"',
-    '<p id="pages-form-note" class="form-status">На GitHub Pages отправка заявок недоступна.</p>\n          <p class="form-status"'
+    '<p class="form-status" role="status" aria-live="polite"></p>',
+    '<p class="form-status" role="status" aria-live="polite" hidden></p>\n          <p id="pages-form-note" class="form-status">На GitHub Pages отправка заявок недоступна.</p>'
   );
 if (!html.includes('data-pages') || !html.includes('id="pages-form-note"') || !html.includes('disabled aria-describedby="pages-form-note"')) {
   throw new Error('Could not disable form submission for GitHub Pages');
