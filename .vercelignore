@@ -1,0 +1,14 @@
+server/
+.playwright-mcp/
+.git/
+.env
+.env.*
+node_modules/
+qa/
+screenshots/
+versions/
+info/
+_site/
+_site-first-build/
+_vercel-static/
+*.log

@@ -36,3 +36,6 @@ node_modules/
 
 # Сборка GitHub Pages
 /_site/
+
+# Статическая сборка Vercel
+/_vercel-static/
