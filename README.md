@@ -60,7 +60,4 @@ if (-not (Test-Path -LiteralPath '.env')) { Copy-Item .env.example .env }
 npm start
 ```
 
-- [Лендинг на локальном сервере](http://127.0.0.1:3000/)
-- [Админка на локальном сервере](http://127.0.0.1:3000/admin)
-
 Заявки хранятся в `server/data/ritm.sqlite`. SQLite и `server/.env` исключены из Git. После изменения настроек перезапустите сервер.
